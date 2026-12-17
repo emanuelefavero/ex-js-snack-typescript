@@ -70,3 +70,11 @@ Definiamo un nuovo type alias `Team`, che rappresenta un gruppo di lavoro all'in
 - `progettoAttuale` → Nome del progetto su cui lavora il team (può essere `null` se il team è in attesa di assegnazione).
 - `budget` → Importo numerico del budget assegnato al team (sempre presente).
 - `membri` → Una tuple in cui il primo elemento è sempre un Project Manager, seguito da uno o più Developers (almeno un developer obbligatorio).
+
+&nbsp;
+
+---
+
+&nbsp;
+
+[**Go to Top &nbsp; ⬆️**](#snack-typescript)
