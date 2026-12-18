@@ -1,4 +1,5 @@
 import './style.css';
+import type { Dipendente, Developer, ProjectManager, Team } from './types';
 
 const printData = async (data: unknown): Promise<void> => {
   let output: unknown;
@@ -29,6 +30,44 @@ const main = async () => {
   await printData(1);
   await printData(true);
   await printData(Promise.resolve('resolved'));
+
+  const dipendente: Dipendente = {
+    nome: 'Emanuele',
+    cognome: 'Favero',
+    annoNascita: 1989,
+    sesso: 'm',
+    anniDiServizio: [2022, 2023, 2024],
+    emailAziendale: 'emanuele.favero@example.com',
+    contratto: 'indeterminato',
+  };
+
+  const developer: Developer = {
+    ...dipendente,
+    livelloEsperienza: 'Mid',
+    linguaggi: ['JavaScript', 'TypeScript'],
+    certificazioni: [],
+  };
+
+  const projectManager: ProjectManager = {
+    ...dipendente,
+    nome: 'Francesco',
+    cognome: 'Guttuso',
+    annoNascita: 1985,
+    sesso: 'm',
+    anniDiServizio: [2020, 2021, 2022, 2023, 2024],
+    emailAziendale: 'francesco.guttuso@example.com',
+    teamSize: 2,
+    stakeholderPrincipali: [],
+  };
+
+  const team: Team = {
+    nome: 'Frontend',
+    progettoAttuale: 'Portale aziendale',
+    budget: 50_000,
+    membri: [projectManager, developer],
+  };
+
+  console.log(team);
 };
 
 main();
