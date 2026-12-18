@@ -24,6 +24,7 @@ const printData = async (data: unknown): Promise<void> => {
 };
 
 const main = async () => {
+  // Snack 1
   await printData(null);
   await printData([1]);
   await printData('ciao');
@@ -31,6 +32,7 @@ const main = async () => {
   await printData(true);
   await printData(Promise.resolve('resolved'));
 
+  // Snack 2
   const dipendente: Dipendente = {
     nome: 'Emanuele',
     cognome: 'Favero',
@@ -41,6 +43,7 @@ const main = async () => {
     contratto: 'indeterminato',
   };
 
+  // Snack 3
   const developer: Developer = {
     ...dipendente,
     livelloEsperienza: 'Mid',
@@ -60,6 +63,7 @@ const main = async () => {
     stakeholderPrincipali: [],
   };
 
+  // Bonus 3
   const team: Team = {
     nome: 'Frontend',
     progettoAttuale: 'Portale aziendale',
