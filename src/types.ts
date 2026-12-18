@@ -1,6 +1,7 @@
 export type Sesso = 'm' | 'f';
 export type Contratto = 'indeterminato' | 'determinato' | 'freelance';
 export type EmailAziendale = `${string}@${string}`;
+export type LivelloEsperienza = 'Junior' | 'Mid' | 'Senior';
 
 export type Dipendente = {
   nome: string;
@@ -10,4 +11,16 @@ export type Dipendente = {
   anniDiServizio: number[];
   readonly emailAziendale: EmailAziendale;
   contratto: Contratto;
+};
+
+export type Developer = Dipendente & {
+  livelloEsperienza: LivelloEsperienza;
+  linguaggi?: string[];
+  certificazioni: string[];
+};
+
+export type ProjectManager = Dipendente & {
+  teamSize: number | null;
+  budgetGestito?: number;
+  stakeholderPrincipali: string[];
 };
