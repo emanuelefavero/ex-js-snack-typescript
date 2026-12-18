@@ -76,7 +76,9 @@ const main = async () => {
   console.log(team);
 };
 
-main();
+main().catch((error: unknown) => {
+  console.error(error);
+});
 
 // Render
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = /*html*/ `
