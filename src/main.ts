@@ -1,21 +1,21 @@
 import './style.css';
 import type { Dipendente, Developer, ProjectManager, Team } from './types';
 
-const printData = async (data: unknown): Promise<void> => {
+const stampaDato = async (dato: unknown): Promise<void> => {
   let output: unknown;
 
-  if (typeof data === 'string') {
-    output = data.toUpperCase();
-  } else if (typeof data === 'number') {
-    output = data * 2;
-  } else if (typeof data === 'boolean') {
-    output = data ? 'Sì' : 'No';
-  } else if (data === null) {
+  if (typeof dato === 'string') {
+    output = dato.toUpperCase();
+  } else if (typeof dato === 'number') {
+    output = dato * 2;
+  } else if (typeof dato === 'boolean') {
+    output = dato ? 'Sì' : 'No';
+  } else if (dato === null) {
     output = 'Il dato è vuoto';
-  } else if (Array.isArray(data)) {
-    output = data.length;
-  } else if (data instanceof Promise) {
-    output = await data;
+  } else if (Array.isArray(dato)) {
+    output = dato.length;
+  } else if (dato instanceof Promise) {
+    output = await dato;
   } else {
     output = 'Tipo non supportato';
   }
@@ -25,14 +25,14 @@ const printData = async (data: unknown): Promise<void> => {
 
 const main = async () => {
   // Snack 1
-  await printData(null);
-  await printData([1]);
-  await printData('ciao');
-  await printData(1);
-  await printData(true);
-  await printData(false);
-  await printData(Promise.resolve('resolved'));
-  await printData({}); // Tipo non supportato
+  await stampaDato(null);
+  await stampaDato([1]);
+  await stampaDato('ciao');
+  await stampaDato(1);
+  await stampaDato(true);
+  await stampaDato(false);
+  await stampaDato(Promise.resolve('resolved'));
+  await stampaDato({}); // Tipo non supportato
 
   // Snack 2
   const dipendente: Dipendente = {
