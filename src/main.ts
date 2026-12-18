@@ -30,7 +30,9 @@ const main = async () => {
   await printData('ciao');
   await printData(1);
   await printData(true);
+  await printData(false);
   await printData(Promise.resolve('resolved'));
+  await printData({}); // Tipo non supportato
 
   // Snack 2
   const dipendente: Dipendente = {

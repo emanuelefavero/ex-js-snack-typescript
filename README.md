@@ -1,6 +1,6 @@
 # Snack TypeScript
 
-<img src="public/favicon.svg" alt="React Context API icon" width="48" />
+<img src="public/favicon.svg" alt="TypeScript" width="48" />
 
 Esercizi snack su TypeScript, dal mio corso web dev (specializzazione Frontend).
 
