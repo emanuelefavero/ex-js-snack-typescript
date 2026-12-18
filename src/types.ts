@@ -1,8 +1,8 @@
-export type Sesso = 'm' | 'f';
-export type Contratto = 'indeterminato' | 'determinato' | 'freelance';
-export type EmailAziendale = `${string}@${string}`;
-export type LivelloEsperienza = 'Junior' | 'Mid' | 'Senior';
-export type Membri = [ProjectManager, Developer, ...Developer[]];
+type Sesso = 'm' | 'f';
+type Contratto = 'indeterminato' | 'determinato' | 'freelance';
+type EmailAziendale = `${string}@${string}`;
+type LivelloEsperienza = 'Junior' | 'Mid' | 'Senior';
+type Membri = [ProjectManager, Developer, ...Developer[]];
 
 export type Dipendente = {
   nome: string;
